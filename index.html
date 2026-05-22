@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Test</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- PWA manifest inline -->
+  <link rel="manifest" href="data:application/json,{&quot;name&quot;:&quot;English Test&quot;,&quot;short_name&quot;:&quot;English Test&quot;,&quot;display&quot;:&quot;standalone&quot;,&quot;background_color&quot;:&quot;%23dbeafe&quot;,&quot;theme_color&quot;:&quot;%232563eb&quot;}">
+  <!-- PWA / mobile icon -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAFNklEQVR4nO3cy20UQRhF4Z4RGRhngFmQATsCYWeLGBwCMVh4RyDsyIAFJgNMBkiwQGVmyj099fjrdet8OwQ2zczhurplebd04ur655/W14A8D/eXu9bX0OwCCFhfi8Cr/oVEPK9acRf/S4gYvpJxF/vEhIxzSoRt/gkJGbEsw95bfaJlIWaksezG5H8GIcNK7lpnLzQxw1JuT1lBEzNKyOkqad4JGbXEHkGiF5qYUVNsb1FBEzNaiOkuOGhiRkuh/Zk+hwZaCwqadUYPQjo8GzQxoyfnetwMmpjRo60uOUNDysmgWWf07FSfq0ETM0aw1ilHDkh5FjTrjJH4vbLQkHIUNOuMER12y0JDCkFDylPQHDcwMtcvCw0pBA0pu2XhuAEdLDSkEDSkEDSk7Dk/QwkLDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEXcn3Ty9bX8IUdny3XVlrIb++eWxwJXMg6EJCFpmw7RG0sZSjBWHbIWgjFmdkws5H0JlK3OwRdjqecmQo9eSCJyLpWOgENYNjreMQdISWy0nYYQg6QE9HAMLeRtAbegrZR9jrCHpFzyH7CPsYQR8YKWQfYf9D0MvYIftmD3vqoJVC9s0a9pRBK4fsmy3sqYKeKWTfLGFPEfTMIfvUw5b/Xg5iPqb+esgutPobZ0FxreWCJuR4SmHLBE3I+RTCHj5oQrY3ctjDBk3I5Y0Y9nBBE3J7PYc+3GO71zePXb+gaGu4oB3CLmfk1/VF6wvI5V58jiL5Rg7ZGXahff5if/kx1K1BdYevj9JXu+EX2ufemLvbi6c37d2rXctL6oofshq5oNcQ9jxfsWSOHCFmeVN9M/27p1joQzOt9UwhO9MF7SiHPWPIzrRBO0phzxyyM33QzshhE/J/U90UhhgtjtGutzQWesUIa03I6wh6Q49hE/I2gg7QQ9iEHIagI7QIm5DjcFOYoFZkxByPhU5Ucq0JOR1BZ7IMm5DzEbSRnLAJ2Q5BG4sJm5DtcVNYyLlYibkMFrqgtbUm5LIIuoIRI/795Wrjd79Wu45YBI0j396/Df4zbz73FzZBY1mWsJBPfUxPYQ/3o8Bi3d1etL6E7nz4+Ovo1ykx+3qJWn6h3ZtH2M9DViS/0L4Zw94K2WKdnR5WWn6hfTMt9gyL7JsuaEc57BlDdqY7cpyiEHZqyNwUChp5sWdeZB8LfcIIYVuGnLPSvazzshD0WT2GXXKRY8LuKWSHoAP1EHbNo8VW2D2G7BB0pBZhc0YOR9CJaoRNyPEIOlOJsAk5HUEbsQibkPMRtLGUsAnZDkEXEhI2Idsj6MLWwibkcgi6krvbC0KugKAhhZ/LASkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSkEDSn7h/vLXeuLAKyw0JBC0JBC0JCyX5Zl4RwNBQ/3lzsWGlIIGlKegubYgZG5flloSCFoSDkKmmMHRnTYLQsNKc+CZqUxEr9XFhpSVoNmpTGCtU5PLjRRo2en+uTIASmbQbPS6NFWl2cXmqjRk3M9Bh05iBo9COmQMzSkBAfNSqOl0P6iFpqo0UJMd9FHDqJGTbG9ZcV5df3zT87HA6ekDmfWTSFrjRJyusp+ykHUsJTbk2mMHEGQymoYTZ9Ds9ZIYdlNsQBZa5xTYgCLLyphw1fyK3nVIwJxz6vWcbTZmZe49bW4p/oLf4k4kJmmINYAAAAASUVORK5CYII=">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="English Test">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="icon" type="image/png" sizes="16x16" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAoklEQVR4nGNkgALV5Nf/GUgEt+eKMjKSqxkGmCjRzMDAwMBEiWaiDLg1RwSvPCO6FwhpYGBgYFBLeYMw4P///5SFgVrKGwa1lDcMB+6QZs6BO/8Z1FLeMLCgCzIwMDA4qDDi1YgMWPApQjYIlwuxGkBIEwxci7GkLB1oLTmOGY0MDAwMsyqEcWpK63iLwsdqALph6JpIMoAQYLo9VxR3nBEBAIR/PUmwjjnUAAAAAElFTkSuQmCC">
+  <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABCUlEQVR4nOWXwQ2CMBSG/0fcQNlAOLiBNwfxJnEGR3AGIzcH4eYGHoQNxA1M6glTQ6F9baES/xMtJd/X15KmBEWS3UOo+n2kzGOS21+NIcFdIlEIuMyjEHA5kX7IwAIhZw/8QgUmL3A/L5y+J+4eMAGmWe1PwHWGOqGWgA8gR4iEEGF/wzSrWWvmXaB5aESKatiCFJWAPOlZ1yAA2CxJ9doarIpSwKeIrqK9Ai4ipktpJMAR4eyhV5HwBPpEuJv3tl0DYFagS8Ql0z8NbbO6XAH0HEanw9w7dH98tvqMjmMXGRWULWAjogNbCehkTKFeBGQRG/BHAPj3iwnQvrGOlTKPKZIbY8MB4A0u5X1FmZ/GnQAAAABJRU5ErkJggg==">
+  <link rel="icon" type="image/png" sizes="48x48" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAABmUlEQVR4nO2azVEDIRiGXxg7iOnA5GAH3izEmxlrSAnWkDE3C9mbHXgw6cCkA2fwRPwGCD/LBwvOPqcsJOz7sCxkSQQ8rJ6/la++Jof9UrjKnYUtBTcxRaT5hpbDA3Y+6atsFZpTugp7QOcV9KBHrHugN2TPvQ/8hyswdYBcZoGpmQVCfL3dFm1fcE+jMYHXmxPb+bIFOHo4RyhZoPSQANKEggI1AofwCVkCLQQOQYWEUqrv70LrzYl1VqjNZR3oSYRmtRYyXTkc2xpZw1E5O/km9CEAeLxzbl5UIdSRXgGzkZoisSMgSsBstKRI6tBNEjBPwiky9p4bJWCeNEckd7LIEjBDpIhwzXIsApoYEc7p+WdY8QpoXCLc68rn0wMA5itgUmox1OGB+Zl4Gu7fPy6vuxQA/iSiHil320XxQNd4eT1765OeiWuKhIJrRu9KlJCJDU3J3lbhEBkTXMO6sZUikxOawr4zB/hFuIJrighQdtsFe2jK/CPf1Ejg+v8QWuewXwpJD6YMk4rOK12FrUNzWvdA6xJmvl9KFLzY8pUPMgAAAABJRU5ErkJggg==">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HOME -->
+  <div id="home-screen">
+    <header class="home-header">
+      <div class="home-badge">
+        <span class="badge-dot"></span>
+        English Test
+      </div>
+      <h1>Ôn Chuẩn Đầu Ra<br><em>Ngoại Ngữ</em></h1>
+      <p class="subtitle">20 đề luyện tập</p>
+    </header>
+    <div class="prac-mode-banner-wrap">
+      <div class="prac-mode-banner" id="btn-practice-mode">
+        <div class="prac-mode-icon-wrap">📚</div>
+        <div class="prac-mode-text">
+          <div class="prac-mode-title">Luyện theo dạng câu</div>
+          <div class="prac-mode-sub">Chọn nhóm câu từ tất cả 20 đề</div>
+        </div>
+        <svg class="prac-mode-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+      </div>
+      <div class="prac-mode-banner prac-mode-banner--wrong" id="btn-wrong-review">
+        <div class="prac-mode-icon-wrap prac-mode-icon-wrap--red">
+          <svg width="26" height="24" viewBox="0 0 26 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Sách đỏ (trái) -->
+            <rect x="0" y="2" width="11" height="20" rx="2.5" fill="#ff6b6b"/>
+            <rect x="0" y="2" width="3" height="20" rx="1.5" fill="rgba(0,0,0,0.15)"/>
+            <rect x="4" y="6" width="5" height="1.5" rx="0.75" fill="rgba(255,255,255,0.7)"/>
+            <rect x="4" y="9" width="4" height="1.5" rx="0.75" fill="rgba(255,255,255,0.5)"/>
+            <!-- Sách xanh lá (phải, nhỏ hơn, dựa vào sách đỏ) -->
+            <rect x="12" y="5" width="9" height="17" rx="2" fill="#4ade80"/>
+            <rect x="12" y="5" width="2.5" height="17" rx="1.2" fill="rgba(0,0,0,0.15)"/>
+            <rect x="16" y="8" width="4" height="1.2" rx="0.6" fill="rgba(255,255,255,0.7)"/>
+            <rect x="16" y="11" width="3" height="1.2" rx="0.6" fill="rgba(255,255,255,0.5)"/>
+            <!-- Sách vàng (nằm ngang phía sau) -->
+            <rect x="1" y="0" width="21" height="4" rx="2" fill="#facc15"/>
+            <rect x="1" y="0" width="21" height="2" rx="1" fill="rgba(255,255,255,0.3)"/>
+          </svg>
+        </div>
+        <div class="prac-mode-text">
+          <div class="prac-mode-title">Ôn câu sai</div>
+          <div class="prac-mode-sub" id="wrong-review-sub">Luyện lại những câu sai</div>
+        </div>
+        <svg class="prac-mode-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+      </div>
+    </div>
+    <div class="exam-grid" id="exam-grid"></div>
+    <footer class="home-footer">
+      <span>NMQ</span>
+      <button class="btn-clear-history" id="btn-clear-history" title="Xoá lịch sử làm bài">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg>
+        Xoá lịch sử
+      </button>
+    </footer>
+  </div>
+
+  <!-- WRONG REVIEW SELECTOR (overlay) -->
+  <div id="wrong-screen" class="hidden">
+    <div class="exam-popup">
+      <nav class="exam-nav">
+        <div class="nav-left">
+          <button id="wrong-btn-back" class="btn-back">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            Trang chủ
+          </button>
+        </div>
+        <div class="nav-center"><span>Ôn câu sai</span></div>
+        <div class="nav-right"></div>
+      </nav>
+      <div class="exam-body">
+        <div class="answer-panel">
+          <div class="answer-content" id="wrong-selector-content">
+            <!-- built by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WRONG REVIEW EXAM (overlay) -->
+  <div id="wrong-exam-screen" class="hidden">
+    <div class="exam-popup">
+      <nav class="exam-nav">
+        <div class="nav-left">
+          <button id="wrong-exam-back" class="btn-back">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            Chọn đề
+          </button>
+        </div>
+        <div class="nav-center"><span id="wrong-exam-title">Ôn câu sai</span></div>
+        <div class="nav-right">
+          <span class="answer-status" id="wrong-answer-status">0/0</span>
+          <button class="btn-submit" id="wrong-btn-submit">Nộp bài</button>
+          <button class="btn-icon-nav" id="wrong-btn-reset" title="Làm lại">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+          </button>
+        </div>
+      </nav>
+      <div class="exam-body">
+        <div class="answer-panel">
+          <div class="answer-content" id="wrong-answer-content"></div>
+          <div class="result-panel hidden" id="wrong-result-panel">
+            <div class="result-circle-wrap">
+              <svg class="result-svg" viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(37,99,235,.08)" stroke-width="9"/>
+                <circle id="wrong-result-arc" cx="60" cy="60" r="50" fill="none" stroke="#2563eb" stroke-width="9"
+                  stroke-dasharray="314" stroke-dashoffset="314" stroke-linecap="round"
+                  transform="rotate(-90 60 60)" style="transition:stroke-dashoffset 1.2s ease"/>
+              </svg>
+              <div class="result-center">
+                <span id="wrong-result-pct">0%</span><small>điểm</small>
+              </div>
+            </div>
+            <div class="result-stats">
+              <div class="stat-item correct">✓ Đúng <strong id="wrong-res-correct">0</strong></div>
+              <div class="stat-item wrong">✗ Sai <strong id="wrong-res-wrong">0</strong></div>
+              <div class="stat-item skip">— Bỏ <strong id="wrong-res-skip">0</strong></div>
+            </div>
+            <div class="result-actions">
+              <button class="btn-review" id="wrong-btn-review">Xem đáp án</button>
+              <button class="btn-retry" id="wrong-btn-retry">Làm lại</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WRONG REVIEW submit modal -->
+  <div class="modal-overlay hidden" id="wrong-modal-submit">
+    <div class="modal">
+      <div class="modal-icon">📋</div>
+      <h3>Nộp bài?</h3>
+      <p>Còn <strong id="wrong-unanswered-count" class="warn-text">0</strong> câu chưa trả lời.</p>
+      <div class="modal-btns">
+        <button class="modal-btn secondary" id="wrong-modal-cancel">Làm tiếp</button>
+        <button class="modal-btn primary" id="wrong-modal-confirm">Nộp bài</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRACTICE MODE SELECTOR (overlay) -->
+  <div id="practice-screen" class="hidden">
+    <div class="exam-popup">
+      <nav class="exam-nav">
+        <div class="nav-left">
+          <button id="prac-btn-back" class="btn-back">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            Trang chủ
+          </button>
+        </div>
+        <div class="nav-center"><span>Luyện theo dạng câu</span></div>
+        <div class="nav-right"></div>
+      </nav>
+      <div class="exam-body">
+        <div class="answer-panel">
+          <div class="answer-content">
+            <div class="prac-selector" id="prac-selector">
+              <div class="prac-section-tabs">
+                <button class="prac-tab active" data-sec="doc">📖 Phần Đọc</button>
+                <button class="prac-tab" data-sec="nghe">🎧 Phần Nghe</button>
+              </div>
+              <div class="prac-group-label">Chọn nhóm câu hỏi:</div>
+              <div class="prac-group-grid" id="prac-group-grid"></div>
+              <button class="prac-start-btn" id="prac-start-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                Bắt đầu luyện tập
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRACTICE EXAM (overlay) -->
+  <div id="prac-exam-screen" class="hidden">
+    <div class="exam-popup">
+      <nav class="exam-nav">
+        <div class="nav-left">
+          <button id="prac-exam-back" class="btn-back">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            Chọn dạng
+          </button>
+        </div>
+        <div class="nav-center"><span id="prac-exam-title">Luyện tập</span></div>
+        <div class="nav-right">
+          <span class="answer-status" id="prac-answer-status">0/0</span>
+          <button class="btn-submit" id="prac-btn-submit">Nộp bài</button>
+          <button class="btn-icon-nav" id="prac-btn-reset" title="Làm lại">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+          </button>
+        </div>
+      </nav>
+      <div class="exam-body">
+        <div class="answer-panel">
+          <div class="answer-content" id="prac-answer-content"></div>
+          <div class="result-panel hidden" id="prac-result-panel">
+            <div class="result-circle-wrap">
+              <svg class="result-svg" viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(37,99,235,.08)" stroke-width="9"/>
+                <circle id="prac-result-arc" cx="60" cy="60" r="50" fill="none" stroke="#2563eb" stroke-width="9"
+                  stroke-dasharray="314" stroke-dashoffset="314" stroke-linecap="round"
+                  transform="rotate(-90 60 60)" style="transition:stroke-dashoffset 1.2s ease"/>
+              </svg>
+              <div class="result-center">
+                <span id="prac-result-pct">0%</span><small>điểm</small>
+              </div>
+            </div>
+            <div class="result-stats">
+              <div class="stat-item correct">✓ Đúng <strong id="prac-res-correct">0</strong></div>
+              <div class="stat-item wrong">✗ Sai <strong id="prac-res-wrong">0</strong></div>
+              <div class="stat-item skip">— Bỏ <strong id="prac-res-skip">0</strong></div>
+            </div>
+            <div class="result-actions">
+              <button class="btn-review" id="prac-btn-review">Xem đáp án</button>
+              <button class="btn-retry" id="prac-btn-retry">Làm lại</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRACTICE submit modal -->
+  <div class="modal-overlay hidden" id="prac-modal-submit">
+    <div class="modal">
+      <div class="modal-icon">📋</div>
+      <h3>Nộp bài?</h3>
+      <p>Còn <strong id="prac-unanswered-count" class="warn-text">0</strong> câu chưa trả lời.</p>
+      <div class="modal-btns">
+        <button class="modal-btn secondary" id="prac-modal-cancel">Làm tiếp</button>
+        <button class="modal-btn primary" id="prac-modal-confirm">Nộp bài</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXAM POPUP (overlay) -->
+  <div id="exam-screen" class="hidden">
+    <div class="exam-popup">
+
+      <nav class="exam-nav">
+        <div class="nav-left">
+          <button id="btn-back" class="btn-back">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+            Đề thi
+          </button>
+          <div class="timer-badge" id="timer-badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+            <span id="timer-text">60:00</span>
+          </div>
+        </div>
+        <div class="nav-center">
+          <span id="nav-title">Đề 1</span>
+        </div>
+        <div class="nav-right">
+          <span class="answer-status" id="answer-status">0/55</span>
+          <div class="score-badge hidden" id="score-badge"><span id="score-text">0/0</span></div>
+          <button class="btn-submit" id="btn-submit">Nộp bài</button>
+          <button class="btn-icon-nav" id="btn-reset" title="Làm lại">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+          </button>
+        </div>
+      </nav>
+
+      <div class="exam-body">
+        <div class="answer-panel">
+          <div class="answer-content" id="answer-content"></div>
+          <div class="result-panel hidden" id="result-panel">
+            <div class="result-circle-wrap">
+              <svg class="result-svg" viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(37,99,235,.08)" stroke-width="9"/>
+                <circle id="result-arc" cx="60" cy="60" r="50" fill="none" stroke="#2563eb" stroke-width="9"
+                  stroke-dasharray="314" stroke-dashoffset="314" stroke-linecap="round"
+                  transform="rotate(-90 60 60)" style="transition:stroke-dashoffset 1.2s ease"/>
+              </svg>
+              <div class="result-center">
+                <span id="result-pct">0%</span><small>điểm</small>
+              </div>
+            </div>
+            <div class="result-stats">
+              <div class="stat-item correct">✓ Đúng <strong id="res-correct">0</strong></div>
+              <div class="stat-item wrong">✗ Sai <strong id="res-wrong">0</strong></div>
+              <div class="stat-item skip">— Bỏ <strong id="res-skip">0</strong></div>
+            </div>
+            <div class="result-actions">
+              <button class="btn-review" id="btn-review">Xem đáp án</button>
+              <button class="btn-retry" id="btn-retry">Làm lại</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- .exam-popup -->
+  </div><!-- #exam-screen -->
+
+  <!-- Submit modal -->
+  <div class="modal-overlay hidden" id="modal-submit">
+    <div class="modal">
+      <div class="modal-icon">📋</div>
+      <h3>Nộp bài?</h3>
+      <p>Còn <strong id="unanswered-count" class="warn-text">0</strong> câu chưa trả lời.</p>
+      <div class="modal-btns">
+        <button class="modal-btn secondary" id="modal-cancel">Làm tiếp</button>
+        <button class="modal-btn primary" id="modal-confirm">Nộp bài</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Start exam modal -->
+  <div class="modal-overlay hidden" id="modal-start">
+    <div class="modal">
+      <div class="modal-icon" id="modal-start-icon">📝</div>
+      <h3 id="modal-start-title">Đề 1</h3>
+      <p id="modal-start-desc">Thời gian: 60 phút</p>
+      <div class="modal-btns" id="modal-start-btns">
+        <button class="modal-btn secondary" id="modal-start-cancel">Huỷ</button>
+        <button class="modal-btn warning hidden" id="modal-start-reset">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+          Làm lại
+        </button>
+        <button class="modal-btn primary" id="modal-start-confirm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          Bắt đầu làm bài
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Clear history modal -->
+  <div class="modal-overlay hidden" id="modal-clear">
+    <div class="modal">
+      <div class="modal-icon">🗑️</div>
+      <h3>Xoá lịch sử?</h3>
+      <p>Toàn bộ kết quả và tiến trình làm bài sẽ bị xoá.</p>
+      <div class="modal-btns">
+        <button class="modal-btn secondary" id="modal-clear-cancel">Huỷ</button>
+        <button class="modal-btn primary" id="modal-clear-confirm">Xoá tất cả</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="exam_data.js"></script>
+  <script src="questions_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
